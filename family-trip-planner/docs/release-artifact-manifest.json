@@ -1,0 +1,291 @@
+{
+  "generatedAt": "2026-06-22T14:17:09.202Z",
+  "packageName": "family-trip-planner",
+  "packageVersion": "0.1.0",
+  "artifactRoot": "dist",
+  "fileCount": 56,
+  "totalBytes": 577099,
+  "manifestSha256": "2d09740323745cd35b87bf4c16ca42983853e37ac8a6946141965dc129d73830",
+  "files": [
+    {
+      "path": "app-origin.wxss",
+      "sizeBytes": 460,
+      "sha256": "5274cf66b1ccdc82cf0aef25a248c982412991ab6b8a6c079fa29bb98d2a5700"
+    },
+    {
+      "path": "app.js",
+      "sizeBytes": 96973,
+      "sha256": "e73aeb366d6536c306d9b492a3272a81d295e56ecbf6c5fa23a83ac20b1f969a"
+    },
+    {
+      "path": "app.js.LICENSE.txt",
+      "sizeBytes": 749,
+      "sha256": "08604636b38ae83699d7a95fc32255f871cbee504511ee89fdef4f98cdfcc356"
+    },
+    {
+      "path": "app.json",
+      "sizeBytes": 423,
+      "sha256": "be6619cd711cdf786d6205c4f082df2bbea2d484e2f859a13720a8ea96f4c065"
+    },
+    {
+      "path": "app.wxss",
+      "sizeBytes": 52,
+      "sha256": "376e2cf0ff73ce300bd1704f920e9247676fea1c42e60a9e0e963eb0a1255bc7"
+    },
+    {
+      "path": "base.wxml",
+      "sizeBytes": 62524,
+      "sha256": "b512e8e075cb18adf0f66e4d73ded82d6c62c59abdfdffb12dc0e7f245655330"
+    },
+    {
+      "path": "common.js",
+      "sizeBytes": 111928,
+      "sha256": "c4c4bc8d3fd56f4d33f6a24a966730ab04ea3622d8bd0eb4c790f5a0414d4d2f"
+    },
+    {
+      "path": "common.wxss",
+      "sizeBytes": 4260,
+      "sha256": "289357b55f6a8839256a74d02873c2e92f6f845d64d0b7f62bead574879ab3fa"
+    },
+    {
+      "path": "comp.js",
+      "sizeBytes": 169,
+      "sha256": "47d43b28048a7e3ca6fb157c2338b03adbce5c48aad84fc8e6fc6aed23fc45cd"
+    },
+    {
+      "path": "comp.json",
+      "sizeBytes": 86,
+      "sha256": "0ffa23661c3005b00e0167f3eb2b2cac516bd754223e8b0fa4d51e68e66d7dc0"
+    },
+    {
+      "path": "comp.wxml",
+      "sizeBytes": 140,
+      "sha256": "904495b6e07f81d74f23d713c7f42a7450189f56879e329e5353e18d08201165"
+    },
+    {
+      "path": "pages/feedback/index.js",
+      "sizeBytes": 5676,
+      "sha256": "250104054bee9a87b8254c7d47d7572f03ace690a7aabe97dc5df5993840f8c1"
+    },
+    {
+      "path": "pages/feedback/index.json",
+      "sizeBytes": 81,
+      "sha256": "291a6eeb3175867e91ea51c8ff10f1ce082e23782795be2d5700be5b98889f56"
+    },
+    {
+      "path": "pages/feedback/index.wxml",
+      "sizeBytes": 80,
+      "sha256": "38b0088b8c33e0f5dd9b2a934df461c91ad48cc818bb5dce849a336fae6e7ff6"
+    },
+    {
+      "path": "pages/feedback/index.wxss",
+      "sizeBytes": 952,
+      "sha256": "588dba8550842dab704175f4bbde801d2f7c3d9b38bb4dea54c7192256756bf4"
+    },
+    {
+      "path": "pages/home/index.js",
+      "sizeBytes": 6843,
+      "sha256": "2c5e93f1ef5f7a34847ceecdac64578f0d05822f96278d22e7d114df4c66e3b2"
+    },
+    {
+      "path": "pages/home/index.json",
+      "sizeBytes": 81,
+      "sha256": "bfebebaaa97128d0908f3a9e91291b2bdd51cf8a67d8eb1de81ba0d274556f72"
+    },
+    {
+      "path": "pages/home/index.wxml",
+      "sizeBytes": 80,
+      "sha256": "38b0088b8c33e0f5dd9b2a934df461c91ad48cc818bb5dce849a336fae6e7ff6"
+    },
+    {
+      "path": "pages/home/index.wxss",
+      "sizeBytes": 1039,
+      "sha256": "326607e35f6f67b051249c34159819de839f60b0e8a34e6bd60f02f48904b633"
+    },
+    {
+      "path": "pages/members/edit.js",
+      "sizeBytes": 9687,
+      "sha256": "b542c613707bfa3d7bb972d818b475196dc5bb71d3fde833b403e9345d50be4d"
+    },
+    {
+      "path": "pages/members/edit.json",
+      "sizeBytes": 81,
+      "sha256": "7b4c77eaa5e8f496f8fceba0112815257cc98c80a0d6f7f2943651cfcb3fd10b"
+    },
+    {
+      "path": "pages/members/edit.wxml",
+      "sizeBytes": 80,
+      "sha256": "38b0088b8c33e0f5dd9b2a934df461c91ad48cc818bb5dce849a336fae6e7ff6"
+    },
+    {
+      "path": "pages/members/edit.wxss",
+      "sizeBytes": 952,
+      "sha256": "3e5a5e4c7175be25c549e53fad6a5cf21b9c1a56adaec1781a72b49a62e74848"
+    },
+    {
+      "path": "pages/members/index.js",
+      "sizeBytes": 4734,
+      "sha256": "a2c8dc46f101d870b334f00f0c5fd20ebacad77e2f58c7722a43807735705426"
+    },
+    {
+      "path": "pages/members/index.json",
+      "sizeBytes": 81,
+      "sha256": "bda8dd3053e306c68b2f94a9c3495b836c200a40d11154be6acc5ac58070c1b8"
+    },
+    {
+      "path": "pages/members/index.wxml",
+      "sizeBytes": 80,
+      "sha256": "38b0088b8c33e0f5dd9b2a934df461c91ad48cc818bb5dce849a336fae6e7ff6"
+    },
+    {
+      "path": "pages/reroute/index.js",
+      "sizeBytes": 21464,
+      "sha256": "90e0daf0aa64d6261dbfb4a131a179e20edeac5df00acb35bb1b2e32e80b0c41"
+    },
+    {
+      "path": "pages/reroute/index.json",
+      "sizeBytes": 41,
+      "sha256": "9989a3ee5e867ca0e691668b4447fa5212f4cb766aa22f009b1ac55b23aa4229"
+    },
+    {
+      "path": "pages/reroute/index.wxml",
+      "sizeBytes": 80,
+      "sha256": "38b0088b8c33e0f5dd9b2a934df461c91ad48cc818bb5dce849a336fae6e7ff6"
+    },
+    {
+      "path": "pages/reroute/index.wxss",
+      "sizeBytes": 386,
+      "sha256": "c4774248ba1c31c5ef69435ae0f3dee30dfb9a9da74098041aa640b9c9918124"
+    },
+    {
+      "path": "pages/settings/account.js",
+      "sizeBytes": 2833,
+      "sha256": "25a3a95390d64dd07ef28f0477586cde85109f40b48579a5f7877d9470ae8add"
+    },
+    {
+      "path": "pages/settings/account.json",
+      "sizeBytes": 81,
+      "sha256": "95bcc32278f34fac430f62793aa90f6913342ab5a6f5d3a5c1d4d84c193a062a"
+    },
+    {
+      "path": "pages/settings/account.wxml",
+      "sizeBytes": 80,
+      "sha256": "38b0088b8c33e0f5dd9b2a934df461c91ad48cc818bb5dce849a336fae6e7ff6"
+    },
+    {
+      "path": "pages/settings/account.wxss",
+      "sizeBytes": 521,
+      "sha256": "a621f736589f1ab50067a0d879f700d288edd36e16aa332bbab3f86bc4228a59"
+    },
+    {
+      "path": "pages/settings/privacy.js",
+      "sizeBytes": 3610,
+      "sha256": "066519c465bdb2b846e929c682350d4e432e8bfb3efea925b8f1ba8047bd7bb1"
+    },
+    {
+      "path": "pages/settings/privacy.json",
+      "sizeBytes": 81,
+      "sha256": "361475af297eb774db22cd0bd130fcce9d484930a57cc9e122c12ce984e95fb6"
+    },
+    {
+      "path": "pages/settings/privacy.wxml",
+      "sizeBytes": 80,
+      "sha256": "38b0088b8c33e0f5dd9b2a934df461c91ad48cc818bb5dce849a336fae6e7ff6"
+    },
+    {
+      "path": "pages/settings/privacy.wxss",
+      "sizeBytes": 815,
+      "sha256": "d25152a01545006ab2646003752478cd0a44fd5f498ff437362816fc03c1013a"
+    },
+    {
+      "path": "pages/trips/create/index.js",
+      "sizeBytes": 20561,
+      "sha256": "ca6008967da932b477cd5a9f1b776d4147a07a0868474d5d5e162980eab129cb"
+    },
+    {
+      "path": "pages/trips/create/index.json",
+      "sizeBytes": 84,
+      "sha256": "a166e419ea0db5034831b515c5d040a48544e325b7472da2933edb15d1766593"
+    },
+    {
+      "path": "pages/trips/create/index.wxml",
+      "sizeBytes": 83,
+      "sha256": "db460a8cfc6a6ec2a910676636b6cde02b938ad33dbafb1107e364db634957df"
+    },
+    {
+      "path": "pages/trips/create/index.wxss",
+      "sizeBytes": 2035,
+      "sha256": "90826e25e2f077993211160ce4b87b6518fafa38c2029c22e8ac9908b812dde6"
+    },
+    {
+      "path": "pages/trips/detail/index.js",
+      "sizeBytes": 33183,
+      "sha256": "bd8c0d9252bf7ccd3537e8c2d35307efe0fc4a14d47ad8d7adadc02cd8399587"
+    },
+    {
+      "path": "pages/trips/detail/index.json",
+      "sizeBytes": 44,
+      "sha256": "8903d53c2c766351517ee1ec40de991d95a4bee9e45c1e52ac238af2caa3ad8c"
+    },
+    {
+      "path": "pages/trips/detail/index.wxml",
+      "sizeBytes": 83,
+      "sha256": "db460a8cfc6a6ec2a910676636b6cde02b938ad33dbafb1107e364db634957df"
+    },
+    {
+      "path": "pages/trips/detail/index.wxss",
+      "sizeBytes": 3465,
+      "sha256": "48351fea97cd51370ac61cb0a8c0966811f34219dcc23fd9f7058418433170cf"
+    },
+    {
+      "path": "pages/trips/preview/index.js",
+      "sizeBytes": 18592,
+      "sha256": "3bd9cb4bf361cb8a999d74ba428d62ce5faf7ad1e658598468b42c6db5ff4728"
+    },
+    {
+      "path": "pages/trips/preview/index.json",
+      "sizeBytes": 84,
+      "sha256": "4731d83715fce033f5434ab724c39ad99aa072517c26f67fb339eb9b7c2e3ec9"
+    },
+    {
+      "path": "pages/trips/preview/index.wxml",
+      "sizeBytes": 83,
+      "sha256": "db460a8cfc6a6ec2a910676636b6cde02b938ad33dbafb1107e364db634957df"
+    },
+    {
+      "path": "pages/trips/preview/index.wxss",
+      "sizeBytes": 1755,
+      "sha256": "819c37670b91d306fc5eaa6bcd3635fb8d79fb910bd37b500c0ccaf3ded653d8"
+    },
+    {
+      "path": "project.config.json",
+      "sizeBytes": 924,
+      "sha256": "8b1e8d31ced5f854d82a65fd23e113bb836e76288cef8b13b6d4bc444ea089ce"
+    },
+    {
+      "path": "runtime.js",
+      "sizeBytes": 2211,
+      "sha256": "c4afd7d64ac46b778a951de08161766f978d0874a3d47216fc0b3783e64bfe46"
+    },
+    {
+      "path": "taro.js",
+      "sizeBytes": 133002,
+      "sha256": "c70b9e6c48617c41079e994fe6c420aab76427ae84d61ed77f39d068bc52c932"
+    },
+    {
+      "path": "utils.wxs",
+      "sizeBytes": 997,
+      "sha256": "e4ebe8c13a8ed5d58ae32d378f1f1947d51d796a620987d43bfc438631372728"
+    },
+    {
+      "path": "vendors.js",
+      "sizeBytes": 20899,
+      "sha256": "69384ea2eea541446da2643782dfc07305581f1380bfcedc23a4862bf014de3f"
+    },
+    {
+      "path": "vendors.js.LICENSE.txt",
+      "sizeBytes": 651,
+      "sha256": "784f801887c62e7fca78a248e53a4d12adaa07e92a30941269d1f6408e95584f"
+    }
+  ]
+}

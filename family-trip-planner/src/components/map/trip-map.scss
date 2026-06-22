@@ -1,0 +1,54 @@
+.trip-map-shell {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #dbeafe;
+}
+
+.trip-map {
+  width: 100%;
+  height: 100%;
+}
+
+.trip-map-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--color-muted);
+  font-size: 28px;
+}
+
+.trip-map-badge {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  z-index: 2;
+}
+
+.route-summary-panel {
+  position: absolute;
+  top: 84px;
+  right: 24px;
+  z-index: 2;
+  display: flex;
+  max-width: 420px;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 22px;
+  box-shadow: 0 12px 34px rgba(15, 23, 42, 0.12);
+}
+
+.route-summary-title {
+  color: var(--color-text);
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.route-summary-row {
+  color: var(--color-muted);
+  font-size: 22px;
+  line-height: 1.4;
+}

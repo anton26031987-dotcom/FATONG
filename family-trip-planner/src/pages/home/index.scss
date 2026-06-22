@@ -1,0 +1,80 @@
+.home-page {
+  min-height: 100vh;
+  padding: var(--space-page);
+  box-sizing: border-box;
+}
+
+.hero-card,
+.section-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 32px;
+  margin-bottom: 28px;
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+  box-shadow: 0 12px 36px rgba(15, 23, 42, 0.08);
+}
+
+.empty-card {
+  border: 2px dashed #cbd5e1;
+  box-shadow: none;
+}
+
+.eyebrow {
+  color: var(--color-primary);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.title {
+  color: var(--color-text);
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.description,
+.trip-meta {
+  color: var(--color-muted);
+  font-size: 28px;
+  line-height: 1.6;
+}
+
+.primary-button {
+  margin: 12px 0 0;
+  color: #fff;
+  background: var(--color-primary);
+  border-radius: 999px;
+}
+
+.secondary-button {
+  margin: 12px 0 0;
+  color: var(--color-primary);
+  background: #eff6ff;
+  border-radius: 999px;
+}
+
+.danger-button {
+  margin: 12px 0 0;
+  color: #b91c1c;
+  background: #fee2e2;
+  border-radius: 999px;
+}
+
+.section-title {
+  color: var(--color-muted);
+  font-size: 24px;
+}
+
+.trip-name {
+  color: var(--color-text);
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.trip-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}

@@ -1,0 +1,72 @@
+.restaurant-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 28px;
+  background: #fff7ed;
+  border-radius: var(--radius-card);
+}
+
+.restaurant-title {
+  color: var(--color-text);
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.restaurant-description,
+.restaurant-warning {
+  color: var(--color-muted);
+  font-size: 26px;
+  line-height: 1.5;
+}
+
+.restaurant-warning {
+  color: var(--color-danger);
+}
+
+.restaurant-input {
+  padding: 18px 20px;
+  color: var(--color-text);
+  font-size: 26px;
+  background: #fff;
+  border-radius: 18px;
+}
+
+.restaurant-primary-button {
+  margin: 8px 0 0;
+  color: #fff;
+  background: var(--color-primary);
+  border-radius: 999px;
+}
+
+.restaurant-secondary-button {
+  margin: 8px 0 0;
+  color: var(--color-primary);
+  background: #fff;
+  border: 1px solid var(--color-primary);
+  border-radius: 999px;
+}
+
+.restaurant-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px;
+  background: #fff;
+  border-radius: 18px;
+}
+
+.restaurant-name {
+  color: var(--color-text);
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.restaurant-diff {
+  padding: 18px;
+  color: var(--color-text);
+  font-size: 26px;
+  line-height: 1.5;
+  background: #fff;
+  border-radius: 18px;
+}

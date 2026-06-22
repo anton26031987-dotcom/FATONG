@@ -1,0 +1,116 @@
+.trip-create-page {
+  min-height: 100vh;
+  padding: var(--space-page);
+  box-sizing: border-box;
+}
+
+.trip-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 32px;
+  margin-bottom: 28px;
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+  box-shadow: 0 12px 36px rgba(15, 23, 42, 0.08);
+}
+
+.eyebrow {
+  color: var(--color-primary);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.title {
+  color: var(--color-text);
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.section-title {
+  color: var(--color-text);
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.description {
+  color: var(--color-muted);
+  font-size: 28px;
+  line-height: 1.6;
+}
+
+.field-label {
+  color: var(--color-text);
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.field-input {
+  min-height: 72px;
+  padding: 0 20px;
+  color: var(--color-text);
+  font-size: 28px;
+  background: #fff;
+  border: 2px solid #e2e8f0;
+  border-radius: 18px;
+  box-sizing: border-box;
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.chip {
+  margin: 0;
+  color: var(--color-muted);
+  background: #fff;
+  border-radius: 999px;
+}
+
+.chip.active {
+  color: #fff;
+  background: var(--color-primary);
+}
+
+.primary-button,
+.secondary-button,
+.danger-button {
+  margin: 12px 0 0;
+  border-radius: 999px;
+}
+
+.primary-button {
+  color: #fff;
+  background: var(--color-primary);
+}
+
+.secondary-button {
+  color: var(--color-primary);
+  background: #eff6ff;
+}
+
+.danger-button {
+  color: #fff;
+  background: var(--color-danger);
+}
+
+.summary-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 18px;
+}
+
+.error-text {
+  color: var(--color-danger);
+  font-size: 24px;
+}
+
+.warning-text {
+  color: #b45309;
+  font-size: 24px;
+}

@@ -1,0 +1,52 @@
+packages:
+  - "."
+
+overrides:
+  esbuild@<=0.24.2: ^0.25.12
+  glob@>=10.2.0 <10.5.0: ^10.5.0
+  got@<11.8.5: ^11.8.5
+  http-cache-semantics@<4.1.1: ^4.1.1
+  http-proxy-middleware@>=0.16.0 <3.0.6: ^3.0.6
+  postcss@<8.4.31: ^8.4.31
+  postcss@<8.5.10: ^8.5.10
+  serialize-javascript@<=7.0.2: ^7.0.3
+  serialize-javascript@>=5.0.0 <7.0.5: ^7.0.5
+  swiper: 12.1.2
+  uuid@<11.1.1: ^11.1.1
+  webpack-dev-server@<5.2.5: ^5.2.5
+  webpack-dev-server@<=5.2.0: ^5.2.1
+  webpack-dev-server@<=5.2.3: ^5.2.4
+  webpack@>=5.0.0-alpha.0 <5.94.0: ^5.94.0
+  webpack@>=5.49.0 <5.104.0: ^5.104.0
+  webpack@>=5.49.0 <=5.104.0: ^5.104.1
+
+peerDependencyRules:
+  allowedVersions:
+    vite: 8.0.16
+
+allowBuilds:
+  "@parcel/watcher": true
+  "@swc/core": true
+  "@tarojs/binding": true
+  "@tarojs/cli": true
+  core-js: true
+  core-js-pure: true
+  esbuild: true
+
+minimumReleaseAgeExclude:
+  - got@11.8.5
+  - webpack@5.94.0
+  - esbuild@0.25.12
+  - http-cache-semantics@4.1.1
+  - http-proxy-middleware@3.0.7
+  - webpack-dev-server@5.2.1
+  - postcss@8.4.31
+  - glob@10.5.0
+  - webpack@5.104.1
+  - webpack@5.104.0
+  - serialize-javascript@7.0.3
+  - postcss@8.5.10
+  - webpack-dev-server@5.2.4
+  - serialize-javascript@7.0.5
+  - uuid@11.1.1
+  - webpack-dev-server@5.2.5

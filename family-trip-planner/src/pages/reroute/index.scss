@@ -1,0 +1,31 @@
+.reroute-page {
+  min-height: 100vh;
+  padding: var(--space-page);
+  box-sizing: border-box;
+  background: #f8fafc;
+}
+
+.hero-card {
+  background: linear-gradient(135deg, #eff6ff, #ffffff);
+}
+
+.eyebrow {
+  color: var(--color-primary);
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.title {
+  color: var(--color-text);
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.status-card.ready {
+  background: #f0fdf4;
+}
+
+.status-card.failed,
+.status-card.timeout {
+  background: #fef2f2;
+}

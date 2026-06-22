@@ -1,0 +1,67 @@
+.ai-panel,
+.ai-progress {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 28px;
+  background: #eef2ff;
+  border-radius: var(--radius-card);
+}
+
+.ai-progress-timeout,
+.ai-progress-failed {
+  background: #fef2f2;
+}
+
+.ai-progress-ready {
+  background: #ecfdf5;
+}
+
+.ai-title {
+  color: var(--color-text);
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.ai-description,
+.ai-question {
+  color: var(--color-muted);
+  font-size: 26px;
+  line-height: 1.5;
+}
+
+.ai-chip {
+  align-self: flex-start;
+  padding: 8px 18px;
+  color: var(--color-primary);
+  font-size: 24px;
+  font-weight: 700;
+  background: #fff;
+  border-radius: 999px;
+}
+
+.ai-input,
+.ai-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 18px 20px;
+  color: var(--color-text);
+  font-size: 26px;
+  background: #fff;
+  border-radius: 18px;
+}
+
+.ai-textarea {
+  min-height: 140px;
+}
+
+.ai-primary-button,
+.ai-secondary-button {
+  margin: 8px 0 0;
+  border-radius: 999px;
+}
+
+.ai-primary-button {
+  color: #fff;
+  background: var(--color-primary);
+}

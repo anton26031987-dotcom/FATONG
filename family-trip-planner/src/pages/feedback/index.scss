@@ -1,0 +1,71 @@
+.feedback-page {
+  min-height: 100vh;
+  padding: var(--space-page);
+  box-sizing: border-box;
+  background: #f8fafc;
+}
+
+.feedback-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 32px;
+  margin-bottom: 28px;
+  background: var(--color-surface);
+  border-radius: var(--radius-card);
+  box-shadow: 0 12px 36px rgba(15, 23, 42, 0.08);
+}
+
+.eyebrow {
+  color: var(--color-primary);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.title {
+  color: var(--color-text);
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.section-title {
+  color: var(--color-text);
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.description,
+.field-label {
+  color: var(--color-muted);
+  font-size: 28px;
+  line-height: 1.6;
+}
+
+.field-input {
+  padding: 18px 22px;
+  background: #f8fafc;
+  border: 2px solid #e2e8f0;
+  border-radius: 18px;
+}
+
+.primary-button,
+.secondary-button,
+.danger-button {
+  margin: 12px 0 0;
+  border-radius: 999px;
+}
+
+.primary-button {
+  color: #fff;
+  background: var(--color-primary);
+}
+
+.secondary-button {
+  color: var(--color-primary);
+  background: #eff6ff;
+}
+
+.danger-button {
+  color: #fff;
+  background: var(--color-danger);
+}
